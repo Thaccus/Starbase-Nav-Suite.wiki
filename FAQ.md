@@ -2,7 +2,8 @@ I want to go to/save a waypoint what buttons do I press in what order?
 
 Press ++ aka WPI and -- aka WPD (all labeled 1) until you get the right waypoint slot (labeled #) hit save (I didn't label this. GL) to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
 ![](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/WpButtonsAnnotated.jpg)
-No autopilot there, press the NAV button
+
+To autopilot there, press the NAV button
 ![](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/PressToAutopilot.jpg)
 Be aware that autopilot must be tuned before it can be used see below.
 
