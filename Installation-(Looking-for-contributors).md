@@ -1,1 +1,3 @@
 Installation text and images here
+
+The AAS rangefinders are a template. Each one represents a quadrant of your ship split up in an X pattern(Up/down/left/right). When you create an AAS array, think about the smallest asteroid and cover your ship such that its smallest cross section cannot fit through your laser gaps. Generally, this can be achieved with a checkerboard pattern where each rangefinder in a row is spaced exactly on hardpoint apart from the next. It is possible to reduce the rangefinder density by creating very lightly angled rangefinders. Generally 0.018 of a degree will get you a nice angle that traverses about half a hardpoint's distance. An angle of.036 will get you a full hardpoint's distance
