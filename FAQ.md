@@ -1,4 +1,6 @@
-**I want to go to/save a waypoint what buttons do I press in what order?**
+# F.A.Q.
+
+### I want to go to/save a waypoint what buttons do I press in what order?
 
 Press ++ aka WPI and -- aka WPD (all labeled 1) until you get the right waypoint slot (labeled #) hit save (I didn't label this. GL) to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
 
@@ -10,24 +12,25 @@ To autopilot there, press the NAV button
 
 Be aware that autopilot must be tuned before it can be used see below.
 
- **My auto pilot is dumb and won't align! How do I tune it to be smarter?**
+ ### My auto pilot is dumb and won't align! How do I tune it to be smarter?
  
- There are eight tuneables: PT(pitch target), YT(yaw target), RT(roll target), L(aiming precision), chill(wait time), EP(Error percentage), ED(Error Distance), ET(End Target?). Ideally you want PT and YT to be a value that will turn you ~30 degrees on an instant input. They will be multiplied by how close you are to proper alignment and if they aren't large enough you may never reach your desired aiming precision. If you have recenter at 100 and pt/yt100 aren't enough(big ship/low thrust problems), you may have to settle for lowering the recenter value on your levers. Values of 50/33/25/20/10/5 will extend the burn but you will need to wait for them to end(see chill). Roll just does minor error correction so small degrees of turning on an instant input is more than enough(a value of 1 was plenty for my small testbed). L Determines the level of accuracy the heading must be for nav to start moving. L values that are too small may never be reached depending on how small a movement you can get out of your thruster tuning. Chill is an important factor for ship operation. **It is important that the ship come to a full rotational stop before asking it where it is going again.** ISAN is most accurate when still and you are likely trying to point at something far away. If your ship is large, increase chill until there is at least .4s of stopped rotation between each alignment burn. I know the waiting hurts, but trust me that it is faster and more accurate to have a bit of chill. EP and ED don't need much attention. EP is the percentage off course(+ED) that triggers a re-orientation. ED is a flat addition to how off course one must be before triggering a re-orient. ET is how far away the ship can be from the exact coord to turn off autopilot. Think of ET like a balloon you are trying to pop with your ship dart, it is only as good as how well you aim(L) and any smaller will lead to retries.
+ There are eight tuneables: PT(pitch target), YT(yaw target), RT(roll target), L(aiming precision), chill(wait time), EP(Error percentage), ED(Error Distance), ET(End Target?). Ideally you want PT and YT to be a value that will turn you ~30 degrees on an instant input. They will be multiplied by how close you are to proper alignment and if they aren't large enough you may never reach your desired aiming precision. If you have recenter at 100 and pt/yt100 aren't enough(big ship/low thrust problems), you may have to settle for lowering the recenter value on your levers. Values of 50/33/25/20/10/5 will extend the burn but you will need to wait for them to end(see chill). Roll just does minor error correction so small degrees of turning on an instant input is more than enough(a value of 1 was plenty for my small testbed). L Determines the level of accuracy the heading must be for nav to start moving. L values that are too small may never be reached depending on how small a movement you can get out of your thruster tuning. Chill is an important factor for ship operation. **It is important that the ship come to a full rotational stop before asking it where it is going again.** ISAN is most accurate when still and you are likely trying to point at something far away. If your ship is large, increase chill until there is at least .4s of stopped rotation between each alignment burn. I know the waiting hurts, but trust me that it is faster and more accurate to have a bit of chill. EP and ED don't need much attention. EP is the percentage off course(+ED) that triggers a re-orientation. ED is a flat addition to how off course one must be before triggering a re-orient. ET is how far away the ship can be from the exact coordinate to turn off autopilot. Think of ET like a balloon you are trying to pop with your ship dart, it is only as good as how well you aim(L) and any smaller will lead to retries.
+
 ![Tuneables underlined in yellow](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/Tuneables.jpg)
  
- **I don't want to redo my binds! Can you make a version that uses standard binds?**
+ ### I don't want to redo my binds! Can you make a version that uses standard binds?
  
- No, join my religion. For real though: The small bind names help with shoving more behavior into fewer lines of code. That makes it easier on me, faster for you, and ensures that my company can all pass ships around and code for them without running into weirdness. Also I like using c-Key for turret shenanigans/strafing and I don't want other things playing with FcuRotationalPitch/Yaw. If you set up your ship binds in the settings menu rather than the V menu then you don't need to redo anything and they work for every ship. I have had some people tell me they have this set up as FcuMfcIO2 so...maybe give that a go if you want. Just make sure you still set up levers for those binds as they need to automatically re-center.
+ For a long time the answer was: No, join my religion. Through happy happenstance, it is superior to not control the LeverState directly. As such the NavSuite now comes as default binds AND can use any bind regime you like. I like using c-Key for turret shenanigans/strafing and I don't want other things playing with FcuRotationalPitch/Yaw, so I don't use standard binds. If you would like to also use custom binds, be sure to rename :FcuForward and :FcuBackward on lines 2-3 of the GenericStates chip. They need to check the state of the levers to control cancelling cruise when you slam the breaks and to resume your previous speed after you avoid an asteroid.![Rename these to your bind regime equivalents](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/GenericsBindsRename.jpg)
 
- **I can't get X to work in combination with your system. What am I doing wrong?**
+ ### I can't get X to work in combination with your system. What am I doing wrong?
  
  Integration hell is real and you have just stepped into it. Welcome :) I have provided a list of all global variables and what they are used for in UsedGlobalVars.txt Ensure you are not overlapping unintentionally, then trace each variable you intentionally overlap though the chips to understand them.
 
- **Can you explain how X chip works?**
+ ### Can you explain how X chip works?
 
  Yes, contact me. Details on readme in Main.
 
-  **Where quad?**
+  ### Where quad?
  
   This system was meant to be approachable for people just getting into the game with little to no shipwrighting or coding chops. At one point I had plans to make a quad version, but monos are more accurate under the relevant conditions and the extra mass just isn't my cup of tea for an inferior product. If you'd like to play with making a quad integration, I'd recommend using Frykes IPSA:
 https://github.com/Tmktahu/IPS/tree/main/IPSA
