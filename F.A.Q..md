@@ -1,5 +1,3 @@
-# F.A.Q.
-
 ### I want to go to/save a waypoint what buttons do I press in what order?
 
 Press ++ aka WPI and -- aka WPD (all labeled 1) until you get the right waypoint slot (labeled #) hit save (I didn't label this. GL) to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
