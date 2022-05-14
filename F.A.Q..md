@@ -24,7 +24,7 @@ Be aware that autopilot must be tuned before it can be used see below.
 
  ### I can't get X to work in combination with your system. What am I doing wrong?
  
- Integration hell is real and you have just stepped into it. Welcome :) I have provided a list of all global variables and what they are used for in UsedGlobalVars.txt Ensure you are not overlapping unintentionally, then trace each variable you intentionally overlap though the chips to understand them.
+ Integration hell is real and you have just stepped into it. Welcome :) I have provided a list of all global variables and what they are used for in [UsedGlobalVars.txt](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/UsedGlobalVars.txt) Ensure you are not overlapping unintentionally, then trace each variable you intentionally overlap though the chips to understand them.
 
  ### Can you explain how X chip works?
 
