@@ -1,6 +1,6 @@
 ALAN ADD IMAGES
 # Preface
-The system and its parts make heavy use of the module system. Make sure that you have your SSC->Modules->Show_Module_Icons setting set to Everything and you have 
+The system and its parts make heavy use of the module system. Make sure that you have your SSC->Modules->Show_Module_Icons setting set to Everything and SSC->Modules->Hide_Overlapping_Module_Icons turned off. All the modules are commented, read those more more information.
 
 ## Autogen
 Autogen requires a rename of the FuelChamberUnitRateLimit to :FCURL and a Single battery on your ship to be renamed :BAT that has its BatteryPriority set to higher than all the rest(most people just leave them all at 0, so setting it to 1 is usually enough). There is a generator button on the right panel in the chair. The button controls a minimum value added to the autogen controller in the GenericStates chip and it's value can be tweaked by changing the number that the :Gen variable gets multiplied by. If you have enough batteries, this button doesn't ever need to be pressed, but batteries are heavy and setting a minimum generator level button like this allows you to skimp on battery weight at the cost of having to turn the ship off when you aren't actively using it. Such a button can also be used as a pre-warm for a massive mining laser array.
