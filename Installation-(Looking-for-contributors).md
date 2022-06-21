@@ -1,4 +1,7 @@
 ALAN ADD IMAGES
+# Preface
+The system and its parts make heavy use of the module system. Make sure that you have your SSC->Modules->Show_Module_Icons setting set to Everything and you have 
+
 ## Autogen
 Autogen requires a rename of the FuelChamberUnitRateLimit to :FCURL and a Single battery on your ship to be renamed :BAT that has its BatteryPriority set to higher than all the rest(most people just leave them all at 0, so setting it to 1 is usually enough). There is a generator button on the right panel in the chair. The button controls a minimum value added to the autogen controller in the GenericStates chip and it's value can be tweaked by changing the number that the :Gen variable gets multiplied by. If you have enough batteries, this button doesn't ever need to be pressed, but batteries are heavy and setting a minimum generator level button like this allows you to skimp on battery weight at the cost of having to turn the ship off when you aren't actively using it. Such a button can also be used as a pre-warm for a massive mining laser array.
 
@@ -11,7 +14,7 @@ The upper rangefinders(:AU) are also used for approach. As such a few of them mu
 ## Levers
 When it comes to levers, a great many people set the LeverBindsMovespeed and LeverCenteringSpeed to 100 as they want all the power the moment they press the button and none the moment they let go. While this can work for some low-thrust ships, those with large thrust to mass ratios will end up pitching and yawing some amount during initial press and release of binds set to 100. The levers in the NavSuite are built to interpolate up to their maximum value over the course of about a second specifically to avoid this pitching and yawing during press and release issue caused by overthrust. If you believe your ship does not have enough thrust to make this an issue for you, feel free to increase your LeverBindsMovespeed and LeverCenteringSpeed. I do not recommend anything over 5 for either. Whatever value you put in the field is the amount the lever state will change by every frame, as such a value of five will scale from 0 to 100 over 1/3 of a second assuming 60fps. The NavSuite controls your sticks by changing the LeverCenterValue and letting the lever state smoothly slide into the desired range at the speed defined by your LeverCenteringSpeed. This means that you can override the controls at anytime(just use your normal keys) and that setting a LeverCenteringSpeed too high will cause the above issue during computer control. Note that the rotational controls do not seem to be affected by overthrust and as such are set to a LeverCenteringSpeed of 100, but the LeverBindsMovespeed should still be small so that you can feather the controls for very small movements. 
 
-## Memory chips
+## Memory Chips
 If you are using the advanced version of the NavSuite, you may notice a lack of memory chips. This is not an error. Rather than pay the weight for 8 chips and slots, I have opted to use the [memsocket80.](https://github.com/Thaccus/Starbase-Nav-Suite/tree/main/Extras) If you wish to use memory chips, you will need to copy out all the values in this module.
 
 Most other problems are currently addressed in the F.A.Q. If you would like documentation on any part of installation or to help provide documentation, feel free to contact me via the methods in the read-me in main.
