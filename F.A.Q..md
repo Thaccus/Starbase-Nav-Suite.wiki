@@ -30,11 +30,15 @@ Hold the back lever until it reaches full backward. Alternatively, turn on cruis
  
  Integration hell is real and you have just stepped into it. Welcome :) I have provided a list of all global variables and what they are used for in [UsedGlobalVars.txt](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/UsedGlobalVars.txt) Ensure you are not overlapping unintentionally, then trace each variable you intentionally overlap through the chips to understand them.
 
- ### Can you explain how X chip works?
+### Can you explain how X chip works?
 
- Yes, contact me. Details on readme in Main.
+ Yes, contact me. Details on read me in Main.
 
-  ### Where quad?
+### Where quad?
  
   This system was meant to be approachable for people just getting into the game with little to no shipwrighting or coding chops. At one point I had plans to make a quad version, but monos are more accurate under the relevant conditions and the extra mass just isn't my cup of tea for an inferior product. If you'd like to play with making a quad integration, I'd recommend using Frykes IPSA:
 https://github.com/Tmktahu/IPS/tree/main/IPSA
+
+### I don't want to put all this in a ship, can you just make me one?
+
+  I sell a ship with all of these things in it [here.](https://sb-creators.org/makers/Thaccus/ship/DAMK4P) It isn't free, but I like to think you get what you pay for even outside the NavSuite implementation.
