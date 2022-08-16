@@ -1,3 +1,7 @@
+### What is the difference between the basic and advanced versions?
+
+The basic version is a simplified and bare-bones implementation of asteroid avoidance, waypoints, compass, autopilot, and approach using approachable build methods. Basic is intended for people that are just beginning their starbase journey. The advanced version is built for experienced shipwrights. It come with extra, more advanced components like the memsocket and fancy building techniques like hidden bolting that generally make it a bit more finicky to set up. The advanced version comes with extra features like galactic alignment, weapons control, asteroid scanning, some generic state management, and soon: relative ship vectors/inertial navigation.
+
 ### I want to go to/save a waypoint what buttons do I press in what order?
 
 Press ++ aka WPI and -- aka WPD (all labeled 1) until you get the right waypoint slot (labeled #) hit save (I didn't label this. GL) to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
