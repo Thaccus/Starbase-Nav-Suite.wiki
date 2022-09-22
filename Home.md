@@ -3,3 +3,5 @@ This is the repository of how-to in the NavSuite. Please do contribute! I do not
 ### [Installation Tips](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/Installation-(Looking-for-contributors))
 
 ### [Frequently Asked Questions](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/F.A.Q.)
+
+### [INS Primer](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/Inertial-Navigation)
