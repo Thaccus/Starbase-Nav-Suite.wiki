@@ -24,4 +24,6 @@ Outputs relative translation of the ship on three axes to RX, RY, RZ. Currently 
 There is a 0-1m/s error on the forward speed when traveling laterally that I have yet to pin down. My current assumption is that it is somehow related to the inherent distance between the laser designator and sensor. Despite me placing them so close that they touch and error out movement in many cases, they still sit somewhere around 0.352m apart. I think that this is fairly good evidence that either one or both objects measure from the base of the sensor(the snap point) and not the tip where the art would suggest. I am also interested in building a frame-rate independent version that multiplies the deflection data by the speed readout to achieve the final result. I welcome any outside attempts.
 
 
-#### Most other problems are currently addressed in the F.A.Q. If you would like documentation on any part of installation or to help provide documentation, feel free to contact me via the methods in the read-me in main.
+***
+
+**Most other problems are currently addressed in the F.A.Q. If you would like documentation on any part of installation or to help provide documentation, feel free to contact me via the methods in the read-me in main.**
