@@ -43,6 +43,9 @@ Hold the back lever until it reaches full backward. Alternatively, turn on cruis
   This system was meant to be approachable for people just getting into the game with little to no shipwrighting or coding chops. At one point I had plans to make a quad version, but monos are more accurate under the relevant conditions and the extra mass just isn't my cup of tea for an inferior product. If you'd like to play with making a quad integration, I'd recommend using Frykes IPSA:
 https://github.com/Tmktahu/IPS/tree/main/IPSA
 
+### Where is the DTW, Dest, Deltas, Heading panel from Archaegeo's waypointing system?
+Deltas and heading were not included as yolol chips because we use compass' three vector unit matrix to handle most orientation matters and extra chips increase the total footprint and mass cost. DTW and Dest still exist even though they are not currently displayed. You can access them by naming any panel to DTW and Dest.
+
 ### I don't want to put all this in a ship, can you just make me one?
 
   I sell a ship with all of these things in it [here.](https://sb-creators.org/makers/Thaccus/ship/DAMK4P) It isn't free, but I like to think you get what you pay for even outside the NavSuite implementation.
