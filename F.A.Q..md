@@ -1,6 +1,17 @@
 ### What is the difference between the basic and advanced versions?
 
-The basic version is a simplified and bare-bones implementation of asteroid avoidance, waypoints, compass, autopilot, and approach using approachable build methods. Basic is intended for people that are just beginning their starbase journey. The advanced version is built for experienced shipwrights. It comes with extra, more advanced components like the memsocket and fancy building techniques like hidden bolting that generally make it a bit more finicky to set up. The advanced version comes with extra features like galactic alignment, weapons control, asteroid scanning, some generic state management, anti-drift, and relative ship vectors/inertial navigation.
+The basic version is a simplified and bare-bones implementation of asteroid avoidance, waypoints, compass, autopilot, and approach using approachable build methods. Basic is intended for people that are just beginning their starbase journey. The advanced version is built for experienced shipwrights. It comes with extra, more advanced components like the memsocket and fancy building techniques like hidden bolting that generally make it a bit more finicky to set up. The advanced version comes with extra features like anti-drift, galactic alignment, weapons control, asteroid scanning, some generic state management, and relative ship vectors/inertial navigation.
+
+### I don't want to redo my binds! Can you make a version that uses MY binds?
+ 
+ For a long time the answer was: No, join my religion. Through happy happenstance, it is superior to not control the LeverState directly. As such the NavSuite now comes as default binds AND can use any bind regime you like. I like using c-Key for turret shenanigans/strafing and I don't want other things playing with FcuRotationalPitch/Yaw, so I don't use standard binds. If you would like to also use custom binds, be sure to rename :FcuForward and :FcuBackward on lines 2-3 of the GenericStates chip. They need to check the state of the levers to cancel cruise when you slam the breaks and to resume your previous speed after you avoid an asteroid.
+
+![Rename these to your bind regime equivalents](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/GenericsBindsRename.jpg)
+
+
+### Where is the DTW, Dest, Deltas, Heading panel from Archaegeo's waypointing system?
+
+Deltas and heading were not included as yolol chips because we use compass' three vector unit matrix to handle most orientation matters and extra chips increase the total footprint and mass cost. DTW and Dest still exist even though they are not currently displayed. You can access them by naming a text panel DTW or Dest.
 
 ### I want to go to/save a waypoint. What buttons do I press in what order?
 
@@ -14,17 +25,11 @@ To autopilot there, press the NAV button
 
 Be aware that autopilot must be tuned before it can be used see below.
 
- ### My auto pilot is dumb and won't align! How do I tune it to be smarter?
+### My auto pilot is dumb and won't align! How do I tune it to be smarter?
  
  There are eight tune-ables: PT(pitch target), YT(yaw target), RT(roll target), L(aiming precision), chill(wait time), EP(Error percentage), ED(Error Distance), ET(End Target). Ideally you want PT and YT to be a value that will turn you ~30 degrees on an instant input. They will be multiplied by how close you are to proper alignment and if they aren't large enough you may never reach your desired aiming precision. If you have recenter at 100 and pt/yt100 aren't enough(big ship/low thrust problems), you may have to settle for lowering the recenter value on your levers. Values of 50/33/25/20/10/5 will extend the burn but you will need to wait for them to end(see chill). Roll just does minor error correction so small degrees of turning on an instant input is more than enough(a value of 1 was plenty for my small testbed). L Determines the level of accuracy the heading must be for nav to start moving. L values that are too small may never be reached depending on how small a movement you can get out of your thruster tuning. Chill is an important factor for ship operation. **It is important that the ship come to a full rotational stop before asking it where it is going again.** ISAN is most accurate when still and you are likely trying to point at something far away. If your ship is large, increase chill until there is at least .4s of stopped rotation between each alignment burn. I know the waiting hurts, but trust me that it is faster and more accurate to have a bit of chill. EP and ED don't need much attention. EP is the percentage off course(+ED) that triggers a re-orientation. ED is a flat addition to how off course one must be before triggering a re-orient. ET is how far away the ship can be from the exact coordinate to turn off autopilot. Think of ET like a balloon you are trying to pop with your ship dart. Making it smaller is only as good as how well you aim(L) and any smaller will lead to retries.
 
 ![Tuneables underlined in yellow](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/Tuneables.jpg)
- 
- ### I don't want to redo my binds! Can you make a version that uses MY binds?
- 
- For a long time the answer was: No, join my religion. Through happy happenstance, it is superior to not control the LeverState directly. As such the NavSuite now comes as default binds AND can use any bind regime you like. I like using c-Key for turret shenanigans/strafing and I don't want other things playing with FcuRotationalPitch/Yaw, so I don't use standard binds. If you would like to also use custom binds, be sure to rename :FcuForward and :FcuBackward on lines 2-3 of the GenericStates chip. They need to check the state of the levers to cancel cruise when you slam the breaks and to resume your previous speed after you avoid an asteroid.
-
-![Rename these to your bind regime equivalents](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/GenericsBindsRename.jpg)
 
 ### Help! My ship keeps going forward on its own when I let go of backward!
 
@@ -42,9 +47,6 @@ Hold the back lever until it reaches full backward. Alternatively, turn on cruis
  
   This system was meant to be approachable for people just getting into the game with little to no shipwrighting or coding chops. At one point I had plans to make a quad version, but monos are more accurate under the relevant conditions and the extra mass just isn't my cup of tea for an inferior product. If you'd like to play with making a quad integration, I'd recommend using Frykes IPSA:
 https://github.com/Tmktahu/IPS/tree/main/IPSA
-
-### Where is the DTW, Dest, Deltas, Heading panel from Archaegeo's waypointing system?
-Deltas and heading were not included as yolol chips because we use compass' three vector unit matrix to handle most orientation matters and extra chips increase the total footprint and mass cost. DTW and Dest still exist even though they are not currently displayed. You can access them by naming any panel to DTW and Dest.
 
 ### I don't want to put all this in a ship, can you just make me one?
 
