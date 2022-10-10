@@ -15,13 +15,13 @@ Deltas and heading were not included as yolol chips because we use compass' thre
 
 ### I want to go to/save a waypoint. What buttons do I press in what order?
 
-Press ++ aka WPI and -- aka WPD (all labeled 1) until you get the right waypoint slot (labeled #) hit save (I didn't label this. GL) to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
+Press ++ and -- (labeled 1) until you get the right waypoint slot (labeled #) hit save (I didn't label this. GL) to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
 
-![](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/WpButtonsAnnotated.jpg)
+![Bottons](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/WpButtonsAnnotated.jpg)
 
 To autopilot there, press the NAV button
 
-![](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/PressToAutopilot.jpg)
+![More buttons](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/PressToAutopilot.jpg)
 
 Be aware that autopilot must be tuned before it can be used see below.
 
@@ -50,4 +50,4 @@ https://github.com/Tmktahu/IPS/tree/main/IPSA
 
 ### I don't want to put all this in a ship, can you just make me one?
 
-  I sell a ship with all of these things in it [here.](https://sb-creators.org/makers/Thaccus/ship/DAMK4P) It isn't free, but I like to think you get what you pay for even outside the NavSuite implementation.
+  [Here](https://github.com/Thaccus/Starbase-Nav-Suite/tree/main/Ships) are a few integration lab shuttles that I built in testing that show everything on and working. If you want something more, I sell a medium capacity long range mining ship with all of these things in it [here.](https://sb-creators.org/makers/Thaccus/ship/DAMK4P) It isn't free, but it is cheap and that is to ensure that a newbie doesn't pick it up without a bit of gameplay under their belt. I like to think you get what you pay for even outside the NavSuite implementation.
