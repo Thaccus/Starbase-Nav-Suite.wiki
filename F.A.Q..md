@@ -35,6 +35,10 @@ Be aware that autopilot must be tuned before it can be used see below.
 
 Hold the back lever until it reaches full backward. Alternatively, turn on cruise and then back the speed down. Either way you are setting :CF to 0, which you could also do manually. The way the autopilot creates human priority input has several side effects. One of which is that the centering value (:CF for the forward stick) of sticks needs to be set to speeds you want to go in autopilot and needs to store that value in :FS for use in restoring automated cruise after things like avoidance (since it can't work if cruise is on, due to that being tied to the stick's centering speed). The current plan is to reset the automated cruise storage when you either full-stop(via FcuBackward 100) or turn on cruise. In theory you could also bind the key you use to brake to a progress bar named FS(they set to 0 when activated), but that means you could never adjust speed down. A more elegant solution is available in the advanced navsuite that detects human input to control levers.
 
+### Help! My ship stops after an avoidance and doesn't start again!
+
+Make sure that your HID is not wired across both relays. The side closest to the switches should not be connected to your ship's network. The side opposite the switches should be wired into your ship, but not across to the switched side.
+
 ### I can't get X to work in combination with your system. What am I doing wrong?
  
  Integration hell is real and you have just stepped into it. Welcome :) I have provided a list of all global variables and what they are used for in [UsedGlobalVars.txt](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/UsedGlobalVars.txt) Ensure you are not overlapping unintentionally, then trace each variable you intentionally overlap through the chips to understand them.
