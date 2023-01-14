@@ -8,10 +8,12 @@ Autogen requires a rename of the :FuelChamberUnitRateLimit to :FCURL, :FuelChamb
 
 ## AAS
 The AAS rangefinders are a template. Each one represents a quadrant of the front face of your ship split up in an X pattern(Up/down/left/right). When you create an AAS array, think about the smallest asteroid and cover your ship such that its smallest cross section cannot fit through your laser gaps. Generally, this can be achieved with a checkerboard pattern where each rangefinder in a row is spaced exactly one hardpoint apart from the next. It is possible to reduce the rangefinder density by creating very lightly angled rangefinders. Generally 0.018 of a degree will get you a nice angle that traverses about half a hardpoint's distance. An angle of .036 will get you a full hardpoint's distance. These angles are direct and if you wish to traverse the hardpoint checkerboard diagonally, you need to consult Pythagoras. Also, this is all a rough guide, you can place them a little funky and they will probably work, here is a very solid array example.
+
 ![DAMK5P AAS Array](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/Wiki_AAS_Array.png)
 
 ## Approach
 The upper rangefinders(:AU) are also used for approach. As such a few of them must be left on when AAS is inactive. This will not affect AAS performance nor will they avoid while they are on unless AAS is also on. To do this, rename the RangefinderOnState field(labeled :AAS in Navsuite package) to something other than AAS (I use :Point) and set them to 1. An example of these is now included in the package. They are also nice because they let you know exactly where forward is, which can be hard to tell in very open cockpits. You can also change which rangefinders the system uses for approach by changing the highlighted variables below.
+
 ![Change these variables in the approach chip to your desired rangefidner](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/ApproachChipAUHighlight.png)
 
 ## Levers
