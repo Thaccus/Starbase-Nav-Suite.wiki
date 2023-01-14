@@ -2,6 +2,12 @@
 
 The basic version is a simplified and bare-bones implementation of asteroid avoidance, waypoints, compass, autopilot, and approach using approachable build methods. Basic is intended for people that are just beginning their starbase journey. The advanced version is built for experienced shipwrights. It comes with extra, more advanced components like the memsocket and fancy building techniques like hidden bolting that generally make it a bit more finicky to set up. The advanced version comes with extra features like anti-drift, galactic alignment, weapons control, asteroid scanning, some generic state management, and relative ship vectors/inertial navigation.
 
+### Where are my coordinates? I can't find the panel!
+
+Coordinates are able to be hidden so that you can play without showing them (for streamers and the like) If you cannot see them, try pressing the the POS button on the basic NavSuite (renamed coords on the advanced chair) If you would like to hide your coords at any point, just press on the text panel and the button will pop over them.
+
+![Coords are under this button](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/CoordsUnderHere.jpg)
+
 ### I don't want to redo my binds! Can you make a version that uses MY binds?
  
  For a long time the answer was: No, join my religion. Through happy happenstance, it is superior to not control the LeverState directly. As such the NavSuite now comes as default binds AND can use any bind regime you like. I like using c-Key for turret shenanigans/strafing and I don't want other things playing with FcuRotationalPitch/Yaw, so I don't use standard binds. If you would like to also use custom binds, be sure to rename :FcuForward and :FcuBackward on lines 2-3 of the GenericStates chip. They need to check the state of the levers to cancel cruise when you slam the breaks and to resume your previous speed after you avoid an asteroid.
@@ -20,7 +26,7 @@ Deltas and heading were not included as yolol chips because we use compass' thre
 
 ### Help! My ship keeps going forward on its own when I let go of backward!
 
-Hold the back lever until it reaches full backward. Alternatively, turn on cruise and then back the speed down. Either way you are setting :CF to 0, which you could also do manually. The way the autopilot creates human priority input has several side effects. One of which is that the centering value (:CF for the forward stick) of sticks needs to be set to speeds you want to go in autopilot and needs to store that value in :FS for use in restoring automated cruise after things like avoidance (since it can't work if cruise is on, due to that being tied to the stick's centering speed). The current plan is to reset the automated cruise storage when you either full-stop(via FcuBackward 100) or turn on cruise. In theory you could also bind the key you use to brake to a progress bar named FS(they set to 0 when activated), but that means you could never adjust speed down. A more elegant solution is available in the advanced navsuite that detects human input to control levers.
+Hold the back lever until it reaches full backward. Alternatively, turn on cruise and then back the speed down. Either way you are setting :CF to 0, which you could also do manually. The way the autopilot creates human priority input has several side effects. One of which is that the centering value (:CF for the forward stick) of sticks needs to be set to speeds you want to go in autopilot and needs to store that value in :FS for use in restoring automated cruise after things like avoidance (since it can't work if cruise is on, due to that being tied to the stick's centering speed). The current plan is to reset the automated cruise storage when you either full-stop(via FcuBackward 100) or turn on cruise. In theory you could also bind the key you use to brake to a progress bar named FS(they set to 0 when activated), but that means you could never adjust speed down. A more elegant solution is available in the advanced NavSuite that detects human input to control levers.
 
 ### Help! My ship stops after an avoidance and doesn't resume automated flight!
 
@@ -36,9 +42,9 @@ Make sure that your HID is not wired across both relays. The side closest to the
 
  Yes, contact me. Details on read me in Main.
 
-### Where quad?
+### Where quad ISAN?
  
-  This system was meant to be approachable for people just getting into the game with little to no shipwrighting or coding chops. At one point I had plans to make a quad version, but monos are more accurate under the relevant conditions and the extra mass just isn't my cup of tea for an inferior product. If you'd like to play with making a quad integration, I'd recommend using Frykes IPSA:
+  This system was meant to be approachable for people just getting into the game with little to no shipwrighting or coding chops. At one point I had plans to make a quad version, but monos are more accurate under the relevant conditions and the extra mass just isn't my cup of tea for a less accurate product when stationary. If you'd like to play with making a quad integration, I'd recommend using Fryke's IPSA:
 https://github.com/Tmktahu/IPS/tree/main/IPSA
 
 ### I don't want to put all this in a ship, can you just make me one?
