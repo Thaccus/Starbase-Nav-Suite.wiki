@@ -4,4 +4,4 @@ This is the repository of how-to in the NavSuite. Please do contribute! I do not
 
 ### [Frequently Asked Questions](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/F.A.Q.)
 
-### [Inertial Navigation System Primer](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/Inertial-Navigation)
+### [Navigation System](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/Navigation)
