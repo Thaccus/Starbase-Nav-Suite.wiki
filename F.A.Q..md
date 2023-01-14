@@ -8,18 +8,6 @@ The basic version is a simplified and bare-bones implementation of asteroid avoi
 
 ![Rename these to your bind regime equivalents](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/GenericsBindsRename.jpg)
 
-### I want to go to/save a waypoint. What buttons do I press in what order?
-
-Press ++ and -- (labeled 1) until you get the right waypoint slot (labeled #) hit save (I didn't label this. GL) to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
-
-![Bottons](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/WpButtonsAnnotated.jpg)
-
-To autopilot there, press the NAV button
-
-![More buttons](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/PressToAutopilot.jpg)
-
-Be aware that autopilot must be tuned before it can be used see below.
-
 ### Where are the DTW, Dest, Deltas, Heading panel from Archaegeo's waypointing system?
 
 Deltas and heading were not included as yolol chips because we use compass' three vector unit matrix to handle most orientation matters and extra chips increase the total footprint and mass cost. DTW and Dest still exist even though they are not currently displayed. You can access them by naming a text panel DTW or Dest.
@@ -37,6 +25,7 @@ Hold the back lever until it reaches full backward. Alternatively, turn on cruis
 ### Help! My ship stops after an avoidance and doesn't start again!
 
 Make sure that your HID is not wired across both relays. The side closest to the switches should not be connected to your ship's network. The side opposite the switches should be wired into your ship, but not across to the switched side.
+
 
 ### I can't get X to work in combination with your system. What am I doing wrong?
  
