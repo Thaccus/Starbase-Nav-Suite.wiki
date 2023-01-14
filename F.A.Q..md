@@ -24,7 +24,7 @@ Hold the back lever until it reaches full backward. Alternatively, turn on cruis
 
 ### Help! My ship stops after an avoidance and doesn't resume automated flight!
 
-Make sure that your HID is not wired across both relays. The side closest to the switches should not be connected to your ship's network. The side opposite the switches should be wired into your ship, but not across to the switched side.
+Make sure that your HID is not wired across both relays. The side closest to the switches should not be connected to your ship's network. I have colored the side that should remain on its own network orange. The side opposite the switches should be wired into your ship, but not across to the switched side.
 ![Correct and Incorrect HID wiring](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/HIDYesNo.png)
 
 
