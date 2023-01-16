@@ -6,7 +6,7 @@ Press ++ and -- (labeled 1) until you get the right waypoint slot (labeled #) hi
 
 ![Bottons](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/WpButtonsAnnotated.jpg)
 
-To autopilot there, press the NAV button seen below. Be aware that autopilot must be tuned before it can be used see [here](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/F.A.Q.#my-auto-pilot-is-dumb-and-wont-align-how-do-i-tune-it-to-be-smarter).
+To autopilot there, press the NAV button seen below. Be aware that autopilot must be tuned before it can be used. See [here](https://github.com/Thaccus/Starbase-Nav-Suite/wiki/F.A.Q.#my-auto-pilot-is-dumb-and-wont-align-how-do-i-tune-it-to-be-smarter) for a quick guide on how to do that.
 
 ![More buttons](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/PressToAutopilot.jpg)
 
