@@ -1,5 +1,5 @@
 # Preface
-The system and its parts make heavy use of the module system. Make sure that you have your SSC->Modules->Show_Module_Icons setting set to Everything and SSC->Modules->Hide_Overlapping_Module_Icons turned off. All the modules are commented, read those for even more documentation.
+The system and its parts make heavy use of the module system. Make sure that you have your SSC->Modules->Show_Module_Icons setting set to Everything and SSC->Modules->Hide_Overlapping_Module_Icons turned off. All the modules are commented, read those for even more documentation. Yolol chips (for the most part) have their chipwait fields named what the chip does. If you want to check if you have the right chip pefore pulling it out, just look at it and open the U-Tool.
 ![Modules have descriptions. Read them.](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/ModulesHaveDescriptions.png)
 
 ## Autogen
