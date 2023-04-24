@@ -12,7 +12,7 @@ To autopilot there, press the NAV button seen below. Be aware that autopilot mus
 
 ### Using the waypoint edit feature.
 
-Any time you load a waypoint in the advanced NavSuite, you can edit and re-save it via the EDIT progress bar. To use it, press the get button, and then look at the EDIT progress bar and open your universal tool(U key by default) you can rename the Waypoint by changing the value of the EDIT field, and the coordinates by changing the X, Y, and Z fields below. When you are done with your edits, press the set button to save your changes to the currently selected database entry. Note that you must re-load the waypoint for your changes to take effect
+Any time you load a waypoint in the advanced NavSuite, you can edit and re-save it via the EDIT progress bar. To use it, load a waypoint(wait for the loading message to finish) and press the Get button, then look at the EDIT progress bar and open your universal tool(U key by default) you can rename the Waypoint by changing the value of the EDIT field, and the coordinates by changing the X, Y, and Z fields below. When you are done with your edits, press the set button to save your changes to the currently selected database entry. Note that you must re-load the waypoint for your changes to take effect.
 
 ![Waypoint Editing](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/Wiki_WPImp_Exp.png)
 
