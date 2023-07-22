@@ -43,6 +43,11 @@ Outputs relative translation of the ship on three axes to RX, RY, RZ. Currently 
 Despite me placing the designator and sensor so close that they touch and error out movement in many cases, they still sit somewhere around 0.352m apart. I think that this is fairly good evidence that either one or both objects measure from the base of the sensor(the snap point) and not the tip where the art would suggest, but since the line is skewed rather than rotated, this does not affect the math in a complicated way. I am also interested in building a frame-rate independent version that multiplies the deflection data by the speed readout to achieve the final result. So far we have managed to complete one such component, but the nature of ship part ordering on spawning has caused issues with reliability. More attempts are very welcome.
 
 
+## ESTOP
+
+The emergency stop system allows a ship to counter-thrust any given velocity on the RX, RY, RZ values from the LDTS. It uses PD control systems for each axis on either a .2 or .4 cycle depending on your needs (.4 is often smoother.) One chip controls the forward/backward stopping and state control, and the other chip controls the lateral arrest. Tuning the system is done on the first line of each chip. For the forward chip Y represents the magnitude of counter-thrust that is applied and YD controls the value placed on the rate of change in speed(to check if you would overshoot the stop). For the lateral chip Y is the vertical magnitude and a is the rate of change valuation, and X is the horizonal magnitude while b is the rate of change valuation. I had to shorten those variable names to single chars to fit it all on one line, but TBH I am not super keen on the different char length per chip so these may look different in the future, but I will try to keep ther positions on the chip the same. What the values should be is entirely ship and thrust dependent, but most of the time the magnitude should be between 4 and 10 and the other value at 1/2 to 2/3 of the magnitude. Again, tune to taste.
+
+
 ***
 
 **Most other problems are currently addressed in the F.A.Q. If you would like documentation on any part of installation or to help provide documentation, feel free to contact me via the methods in the read-me in main.**
