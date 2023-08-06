@@ -8,9 +8,16 @@ Coordinates are able to be hidden so that you can play without showing them (for
 
 ![Coords are under this button](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/CoordsUnderHere.jpg)
 
+### How do I edit a waypoint?
+Select the WP you want to edit with the -- and ++ keys on the left panel, then load it with the big blue button above --++. Once it has loaded, press the GET button and open up the progress bar names EDIT with your U-Tool. Change the values to what you want in your waypoint and then close the U-Tool and hit SET.
+
+As a bonus, you can also pass your waypoints around as strings to friends. When you load a waypoint, you can pull its string out of the :WIC field in the Get button. If you want to put a sting into a ship, navigate to the waypoint you want to overwrite, open up the Set button with your U-tool, paste the string into the :WEC field, and then press Set. Note that  you still have to load the waypoint if you want to use it. I didn't have room in the chip to automate that part.
+
+![WP Editing](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/Wiki_WPImp_Exp.png)
+
 ### I don't want to redo my binds! Can you make a version that uses MY binds?
  
- For a long time the answer was: No, join my religion. Through happy happenstance, it is superior to not control the LeverState directly. As such the NavSuite now comes as default binds AND can use any bind regime you like. I like using c-Key for turret shenanigans/strafing and I don't want other things playing with FcuRotationalPitch/Yaw, so I don't use standard binds. If you would like to also use custom binds, be sure to rename :FcuForward and :FcuBackward on lines 2-3 of the GenericStates chip. They need to check the state of the levers to cancel cruise when you slam the breaks and to resume your previous speed after you avoid an asteroid.
+ For a long time the answer was: No, join my religion. Through happy happenstance, it is superior to not control the LeverState directly. As such the NavSuite now comes as default binds AND can use any bind regime you like. If you would like to use custom binds, be sure to rename :FcuForward on line 3 of the GenericStates chip to whatever you renamed your levers to. The ship needs to check the state of the lever to resume your previous cruise speed after automated actions.
 
 ![Rename these to your bind regime equivalents](https://raw.githubusercontent.com/Thaccus/Starbase-Nav-Suite/main/Media/GenericsBindsRename.jpg)
 
@@ -28,7 +35,8 @@ Hold the back lever until it reaches full backward. Alternatively, turn on cruis
 
 ### Help! My ship stops after an avoidance and doesn't resume automated flight!
 
-Make sure that your HID is not wired across both relays. The side closest to the switches should not be connected to your ship's network. I have colored the side that should remain on its own network orange. The side opposite the switches should be wired into your ship, but not across to the switched side.
+Make sure that your HID is not wired across both relays. The side closest to the switches should not be connected to your ship's network. I have colored the side that should remain on its own network orange. The side opposite the switches should be wired into your ship, but not across to the switched side. You can check to see that it is properly disconnected by looking at the orange side memory chip with your U-tool. It shouldn't have the usual even spam on the right panel if it is set up correctly.
+
 ![Correct and Incorrect HID wiring](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/HIDYesNo.png)
 
 
