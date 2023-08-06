@@ -12,7 +12,8 @@ Much of the orientation data in the NavSuite uses a rotation matrix that is popu
 ![Example Receiver Setup](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/ExampleReceiverSetup.png)
 
 ## AAS
-The AAS rangefinders are a template. Each one represents a quadrant of the front face of your ship split up in an X pattern(Up/down/left/right). When you create an AAS array, think about the smallest asteroid and cover your ship such that its smallest cross section cannot fit through your laser gaps. Generally, this can be achieved with a checkerboard pattern where each rangefinder in a row is spaced exactly one hardpoint apart from the next. Note that this is all a rough guide, you can place them a little funky and they will probably work. 
+
+Asteroid avoidance is only as good as your asteroid detection, as such this section is going to be fairly in depth and if you want more guidance, do feel free to ask. The AAS rangefinders are a template. Each one represents a quadrant of the front face of your ship split up in an X pattern(Up/down/left/right). When you create an AAS array, think about the smallest asteroid and cover your ship such that its smallest cross section cannot fit through your laser gaps. Generally, this can be achieved with a checkerboard pattern where each rangefinder in a row is spaced exactly one hardpoint apart from the next. Note that this is all a rough guide, you can place them a little funky and they will probably work. 
 
 There is also the matter of the edges of you ship: If you place all your rangefinders perfectly parallel around the edge of you ship then there is a half a hardpoint perimeter that is outside your detection array. For this reason it is advised to angle your outermost rangefinders away from the ship by 0.001 degrees to account for the dimensions of the rangefinder+hardpoint.
 
