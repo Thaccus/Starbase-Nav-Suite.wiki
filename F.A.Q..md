@@ -40,11 +40,14 @@ Make sure that your HID is not wired across both relays. The side closest to the
 ![Correct and Incorrect HID wiring](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/HIDYesNo.png)
 
 
-### I can't get X to work in combination with your system. What am I doing wrong?
- 
- Integration hell is real and you have just stepped into it. Welcome :) I have provided a list of all global variables and what they are used for in [UsedGlobalVars.txt](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/UsedGlobalVars.txt) Ensure you are not overlapping unintentionally, then trace each variable you intentionally overlap through the chips to understand them.
+### Can I place the receivers in a different way?
+So long as they still form a right angle, you could in theory place the receivers any way you like. In the compass_orient chip there is documentation for changing the code to do the two most common orientations with are upward facing L: |,,,,,,,, and downward facing L: |'''''''' with the front of the ship facing -> toward the single receiver direction. If you want any other orientation I'd be happy to help you sort through the math. These two are just the most common requests so I figured that including them in the chip made this all more approachable for the mathematically disinclined.
 
-### Can you explain how X chip works?
+### I can't get something I made to work in combination with your system. What am I doing wrong?
+ 
+ Integration hell is real and you have just stepped into it. Welcome :) I have provided a list of all global variables and what they are used for in [UsedGlobalVars.txt](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/UsedGlobalVars.txt) Ensure that you are not overlapping unintentionally, then trace each variable you intentionally overlap through the chips to understand them.
+
+### Can you explain how a certain chip works?
 
  Yes, contact me. Details on read me in Main.
 
@@ -55,4 +58,4 @@ https://github.com/Tmktahu/IPS/tree/main/IPSA
 
 ### I don't want to put all this in a ship, can you just make me one?
 
-  [Here](https://github.com/Thaccus/Starbase-Nav-Suite/tree/main/Ships) are a few integration lab shuttles that I built in testing that show everything on and working. If you want something more, I sell a low/medium capacity long range mining ship with all of these things in it [here.](https://sb-creators.org/makers/Thaccus/ship/DAMk5P) It isn't free, but it is cheap and that is to ensure that a newbie doesn't pick it up without a bit of gameplay under their belt. I like to think you get what you pay for even outside the NavSuite implementation.
+  [Here](https://github.com/Thaccus/Starbase-Nav-Suite/tree/main/Ships) are a few integration lab shuttles that I built in testing that show everything on and working. If you want something more, I sell a ~300 crate long range mining ship with all of these things in it [here.](https://sb-creators.org/makers/Thaccus/ship/DAMk5P) It isn't free, but it is cheap and that is to ensure that a newbie doesn't pick it up without a bit of gameplay under their belt. I like to think you get what you pay for even outside the NavSuite implementation. I also make a larger 1184 crate mining ship with C-key controlled mining turrets. However, that ship is significantly more high end and is generally an "upon request" thing.
