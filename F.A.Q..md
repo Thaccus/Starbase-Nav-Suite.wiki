@@ -37,6 +37,8 @@ Hold the back lever until it reaches full backward. Alternatively, turn on cruis
 
 Make sure that your HID is not wired across both relays. The side closest to the switches should not be connected to your ship's network. I have colored the side that should remain on its own network orange. The side opposite the switches should be wired into your ship, but not across to the switched side. You can check to see that it is properly disconnected by looking at the orange side memory chip with your U-tool. It shouldn't have the usual even spam on the right panel if it is set up correctly.
 
+This part is automatically attached as part of the lever cluster in the new cockpit. If you are having this issue, consider updating to a newer version of the NavSuite.
+
 ![Correct and Incorrect HID wiring](https://github.com/Thaccus/Starbase-Nav-Suite/blob/main/Media/HIDYesNo.png)
 
 
