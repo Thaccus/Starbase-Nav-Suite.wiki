@@ -1,5 +1,3 @@
-Initial Page
-
 ### Saving and loading waypoints
 
 Press ++ and -- (labeled 1) until you get the right waypoint slot (labeled #) hit save to store the coordinates to the slot or hit load(labeled 2) to put the coordinates that are already in the slot into the compass.
